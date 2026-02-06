@@ -1,5 +1,4 @@
-![cutie](https://github.com/user-attachments/assets/62f0524e-2782-40d5-aebd-8ae28f4593b6)# Valentines![Uploading cut[index.html](https://github.com/user-attachments/files/25128809/index.html)
-ie.gif…]()
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
